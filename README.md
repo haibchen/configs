@@ -24,6 +24,8 @@ visual-studio-code (whichkey + vscode-neovim)
 tree + tldr + fpp + jq + fd + alfred + docker + SelfControl + intellij + yabai (windown manager) + Amphetamine + asciinema (terminal recording)
 
 
+## Agent
+["Give me irrefutable proof that this works"] (https://x.com/thorstenball/status/2117487350657720363)
 
 ## cliboard integration
 * https://github.com/ojroques/nvim-osc52 and 
